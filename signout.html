@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ParkEase - Sign-out & Receipting</title>
+    <link rel="stylesheet" href="style/signout.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="logo">ParkEase</div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="in-vehicle.html">In-Vehicle</a>
+            <a class="active" href="out-vehicle.html">Out-Vehicle</a>
+            <a href="reports.html">Reports</a>
+        </nav>
+
+        <div class="user">
+            Alex Mukasa
+        </div>
+    </header>
+
+
+    <div class="container">
+
+        <!-- Search -->
+        <div class="search-box">
+            <input type="text" placeholder="Search Receipt by ID or Plate Number (e.g. UAX 123A)">
+            <button>Search</button>
+        </div>
+
+
+        <div class="main-grid">
+
+            <!-- LEFT COLUMN -->
+            <div class="left">
+
+                <div class="card">
+                    <h3>Vehicle & Arrival Details</h3>
+
+                    <div class="grid">
+                        <div>
+                            <label>Driver Name</label>
+                            <p>John Baptist Ssemuwemba</p>
+                        </div>
+
+                        <div>
+                            <label>Vehicle Type</label>
+                            <p>Heavy Truck (T-04)</p>
+                        </div>
+
+                        <div>
+                            <label>Arrival Time</label>
+                            <p>24 Oct 2023, 08:45 AM</p>
+                        </div>
+
+                        <div>
+                            <label>Duration</label>
+                            <p>4 Hours 22 Minutes</p>
+                        </div>
+                    </div>
+
+                    <div class="fee-box">
+                        <span>Calculated Parking Fee</span>
+                        <h2>UGX 17,500</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="card">
+                    <h3>Receiver Information</h3>
+
+                    <div class="form-grid">
+
+                        <div>
+                            <label>Receiver Full Name</label>
+                            <input type="text" placeholder="As shown on ID">
+                        </div>
+
+                        <div>
+                            <label>Phone Number</label>
+                            <input type="text" placeholder="+256 700 000 000">
+                        </div>
+
+                        <div>
+                            <label>NIN Number</label>
+                            <input type="text">
+                        </div>
+
+                        <div>
+                            <label>Gender</label>
+                            <select>
+                                <option>Select Gender</option>
+                                <option>Male</option>
+                                <option>Female</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="actions">
+                        <button class="primary">Confirm Payment & Sign-out</button>
+                        <button class="secondary">Cancel</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT COLUMN -->
+
+            <div class="receipt">
+
+                <div class="receipt-card">
+
+                    <h2>PARKEASE SYSTEMS LTD</h2>
+
+                    <p>Plot 45, Kampala Road, Uganda</p>
+
+                    <hr>
+
+                    <div class="receipt-row">
+                        <span>Receipt No:</span>
+                        <span>PE-2023-10-2445</span>
+                    </div>
+
+                    <div class="receipt-row">
+                        <span>Date:</span>
+                        <span>24 Oct 2023</span>
+                    </div>
+
+                    <div class="receipt-row">
+                        <span>Plate No:</span>
+                        <span>UAX 123A</span>
+                    </div>
+
+                    <div class="receipt-row">
+                        <span>Category:</span>
+                        <span>Heavy Truck</span>
+                    </div>
+
+                    <hr>
+
+                    <div class="total">
+                        TOTAL: UGX 17,500
+                    </div>
+
+                    <p class="thanks">
+                        Thank you for using ParkEase
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
